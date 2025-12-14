@@ -1,0 +1,123 @@
+:root {
+    --bg: #fff8f2;
+    --text: #0b1220;
+    --muted: #556171;
+    --accent: #ff6b6b;
+    --accent2: #ffd166;
+    --radius: 12px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    padding: 30px 16px;
+}
+
+#tarolo {
+    max-width: 980px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: var(--radius);
+    padding: 18px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+}
+
+#fejlec {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px;
+}
+
+#fejlec h1 {
+    margin: 0;
+    color: var(--accent);
+    font-size: 1.4rem
+}
+
+#menu {
+    margin-top: 10px;
+    display: flex;
+    gap: 8px;
+}
+
+#menu a {
+    text-decoration: none;
+    color: var(--muted);
+    background: rgba(255, 107, 107, 0.06);
+    padding: 8px 10px;
+    border-radius: 10px;
+    font-weight: 700;
+}
+
+#menu a:hover {
+    background: var(--accent2);
+    color: #111;
+}
+
+#tartalom {
+    margin-top: 16px;
+    padding: 16px;
+    background: #fffef8;
+    border-radius: 10px
+}
+
+h2 {
+    color: var(--accent2);
+    margin: 0 0 8px
+}
+
+h3 {
+    color: var(--accent);
+    margin: 10px 0 6px
+}
+
+p,
+ul {
+    color: var(--muted);
+    line-height: 1.6
+}
+
+ul {
+    margin-left: 18px
+}
+
+.bubble {
+    display: inline-block;
+    padding: 6px 8px;
+    background: rgba(255, 107, 107, 0.12);
+    border-radius: 999px;
+    color: var(--accent);
+    font-weight: 700;
+    margin-left: 6px
+}
+
+#menu a[href$="index.html"] {
+    background: rgba(255, 107, 107, 0.18);
+    color: #111
+}
+
+@media (max-width:640px) {
+    body {
+        padding: 18px 12px
+    }
+
+    #fejlec h1 {
+        font-size: 1.1rem
+    }
+
+    #tartalom {
+        padding: 12px
+    }
+}
+
+a:focus {
+    outline: 3px solid rgba(255, 107, 107, 0.18);
+    outline-offset: 3px
+}
